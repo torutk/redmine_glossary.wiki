@@ -4,9 +4,9 @@ h2. model classes
 
 Glossary plugin has three model classes.
 
-#. Term
-#. TermCategory
-#. GlossaryStyle
+# Term
+# TermCategory
+# GlossaryStyle
 
 h3. relations of models
 
