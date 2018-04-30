@@ -11,3 +11,4 @@ Glossary plugin has three model classes.
 h3. relations of models
 
 
+!wiki/images/glossary_models_transparent.png(UML class diagram for model classes)!
