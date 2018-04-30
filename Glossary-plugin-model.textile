@@ -10,5 +10,5 @@ Glossary plugin has three model classes.
 
 h3. relations of models
 
+!https://raw.githubusercontent.com/wiki/torutk/redmine_glossary/images/glossary_models_transparent.png(UML class diagram for model classes)!
 
-!wiki/images/glossary_models_transparent.png(UML class diagram for model classes)!
